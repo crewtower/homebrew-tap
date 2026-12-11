@@ -1,6 +1,6 @@
 cask "crewtower" do
-  version "1.1.2"
-  sha256 "ca43f821509adb0c9d223532c9ee6e79337d8d7c650458bc958e596424e4b814"
+  version "1.1.3"
+  sha256 "297286a53c5b6e4022df3f03db080b6a7f13b61c97492c2af7c8b5dceb8418f0"
 
   url "https://dl.crewtower.app/CrewTower-#{version}.dmg?source=homebrew"
   name "CrewTower"
